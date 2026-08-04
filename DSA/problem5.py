@@ -50,13 +50,19 @@ print(x)
 
 numbers = [10, 20, 30, 40, 50]
 
+
 def run(numbers):
-    total_sum = 0 
+    if not numbers:
+        return 0
+
+    total_sum = 0
     count = 0
     for i in numbers:
-        count +=1
+        count += 1
         total_sum += i
-    return total_sum / count    
+    return total_sum / count
+
+
 x = run(numbers)
 print(x)
 
