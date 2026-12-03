@@ -127,30 +127,6 @@ print(x)
 
 
 
-numbers = [12, 90, 45, 3, 100, 78]
-
-def num(numbers):
-    maxi=numbers[0]
-    mini=numbers[0]
-    secon_min = 0
-    secon_max = 0
-    for i in numbers:
-        if maxi < i:
-            secon_max = maxi
-            maxi = i
-        elif secon_max < i and secon_max != i:
-            secon_max = i 
-        if mini > i:
-            secon_min = mini
-            mini = i
-        elif secon_min > i and secon_min != i :
-            secon_min = i 
-    return secon_max,secon_min
-
-x = num(numbers)
-print(x)   
-
-
 
 numbers = [12, 90, 45, 3, 100, 78]
 

@@ -6,10 +6,9 @@ def linearfunction(numbers,target):
             # print(i)
             return i
             # found = True
-    return "element not found"
-
-        
+    return "element not found"        
 print(linearfunction(numbers,200))
+
 
 
 def demo():
@@ -24,6 +23,8 @@ def demo():
 
 x = demo()
 print(x)
+
+
 
 numbers = [5, 10, 15, 20, 25]
 target = int(input("Enter the element :"))
